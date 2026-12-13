@@ -1,0 +1,12 @@
+{
+  "name": "optikernel-ai-web",
+  "version": "1.0.0",
+  "description": "OptiKernel AI: write like Python, run like CUDA, verified in seconds. Web app powered by Agnes AI.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "demo": "AGNES_API_KEY= node server.js"
+  },
+  "engines": { "node": ">=18" }
+}

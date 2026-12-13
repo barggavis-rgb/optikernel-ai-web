@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: optikernel-ai
+    runtime: node
+    plan: free
+    buildCommand: echo "no build step"
+    startCommand: node server.js
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: AGNES_BASE_URL
+        value: https://apihub.agnes-ai.com/v1
+      - key: AGNES_MODEL
+        value: agnes-2.5-flash
+      - key: AGNES_FALLBACK_MODEL
+        value: agnes-2.0-flash
+      - key: AGNES_SHARE_KEY
+        value: owner
+      - key: AGNES_API_KEY
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: AGNES_OWNER_EMAILS
+        sync: false
